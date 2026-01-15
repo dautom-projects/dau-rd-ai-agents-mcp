@@ -31,3 +31,7 @@ mqtt_cache.json
 mqtt_cache.tmp
 mes_cache.json
 mes_cache.tmp
+
+# Environment variables
+.env
+.env.*

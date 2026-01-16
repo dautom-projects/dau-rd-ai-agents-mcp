@@ -48,7 +48,7 @@ logging.basicConfig(
 logger = logging.getLogger("mqtt-mcp-server")
 
 # Load environment variables from .env file (two directories up from src/)
-env_path = Path(__file__).parent.parent.parent.parent / ".env"
+env_path = Path(__file__).parent.parent / ".env"
 load_dotenv(env_path)
 logger.info(f"Loading environment from: {env_path}")
 

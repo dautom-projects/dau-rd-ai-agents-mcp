@@ -1,0 +1,1703 @@
+SNAPSHOT 7
+START: 2026-01-14T10:43:16.765757
+END:   2026-01-14T10:43:36.766115
+ACTIVE_TOPICS: 1698
+
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Air Supply/Edge/Process/AirSupply_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Air Supply/Snowflake/Edge/Process/AirSupply_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Air Supply/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/DPT103_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/DPT104_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/K101_Total_Run_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/PID102_CV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/PID102_PV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/PID103_CV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/PID103_PV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/PID107A_PV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/PT101_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/PT103_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/PT106_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/PTGT103_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/SC102_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/SFBK102_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/STGT102_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/TCV103_Position_Command_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/ACS_Vector_6200/TT102_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/Process/Actual_Volume_Today
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/Process/FIT101_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/Process/FIT101_Totalized_Volume_AT_Standard_Conditions
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/Process/IP106_Val_CVOut
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/Process/LT100_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/Process/LT101_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/Process/LT106_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/Process/One_Minute_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/Process/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Edge/Process/SV101_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/DPT103_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/DPT104_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/K101_Total_Run_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/PID102_CV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/PID102_PV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/PID103_CV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/PID103_PV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/PID107A_PV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/PT101_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/PT103_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/PT106_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/PTGT103_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/SC102_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/SFBK102_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/STGT102_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/TCV103_Position_Command_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/ACS_Vector_6200/TT102_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/Actual_Volume_Today
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/FIT101_Gas_Density
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/FIT101_Gas_Density_at_Standard_Conditions
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/FIT101_Mass_Flow_rate
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/FIT101_Molecular_Weight
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/FIT101_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/FIT101_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/FIT101_Totalized_Volume_AT_Standard_Conditions
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/FIT101_Volume_Flow_rate_at_std_cond
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/IP106_Val_CVOut
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/LT100_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/LT101_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/LT106_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/One_Minute_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/SV100_Val_Sts
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Edge/Process/SV101_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Compression/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/Actual_Volume_Today
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/FIT372_End_Volume
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/FIT372_Liquid_Density
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/FIT372_Mass_Flow
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/FIT372_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/FIT372_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/FIT372_Volumetric_Flow
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/LT371_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/P370A_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/P370A_Seconds
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/PIT371_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Edge/Process/TIT371_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/Actual_Volume_Today
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/FIT372_End_Volume
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/FIT372_Liquid_Density
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/FIT372_Mass_Flow
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/FIT372_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/FIT372_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/FIT372_Volumetric_Flow
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/LT371_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/P370A_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/P370A_Seconds
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/PIT371_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Edge/Process/TIT371_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Condensate/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G901/App_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G901/Curr_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G901/Cyl_Temp_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G901/DownTime_Oper_Actual_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G901/Gen_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G901/Performance
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G901/Rea_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G901/Reactive_Pwr_Month
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G901/Time_Oper_Actual_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G901/Total_Act_Out
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G901/Total_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Active_Pwr_Month
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Active_Total_Pwr_Actual_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/App_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Curr_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Cyl_Temp_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Cyl_Temp_Avg_24hr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/DownTime_Oper_Actual_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Gen_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Performance
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Pwr_Fac
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Rea_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Reactive_Pwr_Month
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Reactive_Total_Pwr_Actual_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Time_Oper_Actual_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Total_Act_Out
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/G902/Total_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/GDIS01/DownTime_Oper_Actual_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/GDIS01/Fuel_Consumption_Rate_24hr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/Production_Active_G901
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/Production_Active_G902
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/Production_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/Production_Day_Reactive
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/Production_Reactive_G901
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/Production_Reactive_G902
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/Pwr_Day_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/Rea_Pwr_Day_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dashboard/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/Actual_Volume_Today
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/CH201_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/DPT202_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/DPT203_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/FIT211_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/IP203_Val_CVOut
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/IP205_Val_CVOut
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/LIT205_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/LIT212_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/One_Minute_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/P201B_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/P201B_Seconds
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/PID203_CV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/PID203_PV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/PIT201_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/PIT205_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/PIT207_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/PIT212_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/PIT221_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/TIT201_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Edge/Process/TIT203_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/Actual_Volume_Today
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/CH201_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/DPT202_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/DPT203_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/FIT211_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/IP203_Val_CVOut
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/IP205_Val_CVOut
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/LIT205_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/LIT212_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/One_Minute_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/P201B_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/P201B_Seconds
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/PID203_CV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/PID203_PV_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/PIT201_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/PIT205_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/PIT207_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/PIT212_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/PIT221_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/TIT201_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Edge/Process/TIT203_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Dewpoint/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Fire And Gas/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Bus_B_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Bus_B_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Bus_B_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Bus_B_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Bus_B_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Bus_B_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Bus_B_Voltage_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Bus_B_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Bus_B_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/CIO308_Aux_Water_Intel_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/CIO308_Fuel_Intel_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/CIO308_Gen_Drive_End_Bearing_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/CIO308_Gen_Phase_A
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/CIO308_Gen_Phase_B
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/CIO308_Gen_Phase_C
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Engine_Running_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Apparent_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Apparent_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Apparent_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Apparent_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Current_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Current_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Current_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Current_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Export_Active_Energy_Counter_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Export_Active_Energy_Counter_Month
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Export_Active_Energy_Counter_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Export_Active_Energy_Counter_Week
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Export_Reactive_Energy_Counter_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Reactive_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Reactive_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Voltage_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Generator_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Multi_Input_22
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/Multi_Input_23
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/RPM
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Generator/U_BB_L3_U_GEN_L3_Phase_Angle
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Ambient_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Average_Exhaust_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Boost_Pressure_Left_rear
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Boost_Pressure_Right_front
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Crankcase_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Engine_Power_Output
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Engine_Torque
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Exhaust_Temperature_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Exhaust_Temperature_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Exhaust_Temperature_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Exhaust_Temperature_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Exhaust_Temperature_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Exhaust_Temperature_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Exhaust_Temperature_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Exhaust_Temperature_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Exhaust_Temperature_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Exhaust_Temperature_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Exhaust_Temperature_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/First_Exhaust_Temperature_Post_Turbine
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Fuel_Control_Valve_Left_Position_In_Percent
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Fuel_Control_Valve_Right_Position_In_Percent
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Gauge_Pre_filter_Oil_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/IMAP_Left_Bank_rear
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/IMAP_Right_Bank_front
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/LSU_Voltage_Left_Bank
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/LSU_Voltage_Right_Bank
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Main_Bearing_Temperature_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Main_Bearing_Temperature_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Oil_Filter_Differential_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Oil_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/RPM_Set_Point
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Reserve_Pressure_1_left
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Reserve_Pressure_2_right
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Second_Exhaust_Temperature_Post_Turbine
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Secondary_Voltage_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/Spark_Reference_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/System_Voltage
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Edge/Process/Motor/The_RPM_Modification_Value_From_A_Generator_Control
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Bus_B_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Bus_B_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Bus_B_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Bus_B_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Bus_B_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Bus_B_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Bus_B_Voltage_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Bus_B_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Bus_B_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/CIO308_Aux_Water_Intel_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/CIO308_Fuel_Intel_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/CIO308_Gen_Drive_End_Bearing_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/CIO308_Gen_Phase_A
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/CIO308_Gen_Phase_B
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/CIO308_Gen_Phase_C
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Engine_Running_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Apparent_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Apparent_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Apparent_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Apparent_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Current_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Current_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Current_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Current_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Export_Active_Energy_Counter_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Export_Active_Energy_Counter_Month
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Export_Active_Energy_Counter_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Export_Active_Energy_Counter_Week
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Export_Reactive_Energy_Counter_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Reactive_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Reactive_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Reactive_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Voltage_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Generator_Voltage_Phase_Angle_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Multi_Input_22
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/Multi_Input_23
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/RPM
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Generator/U_BB_L3_U_GEN_L3_Phase_Angle
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Ambient_Relative_Humidity_as_Reported_from_TriCan_Sensor
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Ambient_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Average_Exhaust_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Boost_Absolute_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Boost_Pressure_Left_rear
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Boost_Pressure_Right_front
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Coolant_Outlet_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Crankcase_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Engine_Power_Output
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Engine_Torque
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/First_Exhaust_Temperature_Post_Turbine
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Fuel_Control_Valve_Left_Position_In_Percent
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Fuel_Control_Valve_Right_Position_In_Percent
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/IMAP_Right_Bank_front
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/LSU_Voltage_Left_Bank
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/LSU_Voltage_Right_Bank
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Main_Bearing_Temperature_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Main_Bearing_Temperature_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Oil_Filter_Differential_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Oil_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Oil_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/RPM_Set_Point
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Reserve_Pressure_1_left
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Reserve_Pressure_2_right
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Second_Exhaust_Temperature_Post_Turbine
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/Spark_Reference_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Edge/Motor/The_RPM_Modification_Value_From_A_Generator_Control
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Analysis_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Act_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_App_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Curr_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Curr_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Curr_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Curr_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Freq
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Rea_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_React_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Unbalanced_Curr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Volt_L1-L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Volt_L1-N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Volt_L2-L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Volt_L2-N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Volt_L3-L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Elc_Volt_L3-N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Thd_Bearing_DE
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Thd_WTL1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Thd_WTL2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Generator/Thd_WTL3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Exh_Temp_Cyl_1L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Exh_Temp_Cyl_1R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Exh_Temp_Cyl_2L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Exh_Temp_Cyl_2R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Exh_Temp_Cyl_3L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Exh_Temp_Cyl_3R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Exh_Temp_Cyl_4L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Exh_Temp_Cyl_4R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Exh_Temp_Cyl_5R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Exh_Temp_Cyl_6L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Exh_Temp_Cyl_6R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Mcl_Bst_Pres_Act_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Mcl_Fuel_Control_Valve_Left_Position
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Mcl_Fuel_Control_Valve_Right_Position
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Mcl_Intk_Air_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Mec_Cyl_Exh_Gas_Temp_Avg_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Wao_Coolant_Out_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Wao_Eng_Oil_Pres
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Motor/Wao_Eng_Oil_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Dashboard/Times/Dt_Current_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Active_Output
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Apparent_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Current_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Current_IL1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Current_IL2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Current_IL3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Frequency
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Volt_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Volt_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Volt_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Volt_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Volt_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Generator/Volt_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Electrical_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Cyl_Exh_Gas_Temp_Avg_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_1L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_1R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_2L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_2R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_3L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_3R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_4L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_4R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_5R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_6L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_6R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mechanical_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mixture_Details/Motor/Fuel_Control_Valve_Left_Position
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mixture_Details/Motor/Fuel_Control_Valve_Right_Position
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mixture_Details/Motor/LP_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mixture_Details/Motor/Temp_IntakeAir
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Mixture_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Termo_Details/Generator/DE
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Termo_Details/Generator/Main_Bearing_Temp3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Termo_Details/Generator/Main_Bearing_Temp5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Termo_Details/Generator/WTL1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Termo_Details/Generator/WTL2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Termo_Details/Generator/WTL3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Termo_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Water_Oil_Details/Motor/Wao_Coolant_Out_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Press
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Tem
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G901/UI/Water_Oil_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Bus_B_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Bus_B_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Bus_B_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Bus_B_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Bus_B_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Bus_B_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Bus_B_Voltage_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Bus_B_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Bus_B_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/CIO308_Aux_Water_Intel_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/CIO308_Gen_Drive_End_Bearing_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/CIO308_Gen_Phase_A
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/CIO308_Gen_Phase_B
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/CIO308_Gen_Phase_C
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Cos_Phi
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Engine_Running_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Apparent_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Apparent_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Apparent_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Apparent_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Current_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Current_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Current_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Current_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Export_Active_Energy_Counter_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Export_Active_Energy_Counter_Month
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Export_Active_Energy_Counter_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Export_Active_Energy_Counter_Week
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Export_Reactive_Energy_Counter_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_PF
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Reactive_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Reactive_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Reactive_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Voltage_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Generator_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/Multi_Input_23
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Generator/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Average_Exhaust_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Boost_Absolute_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Boost_Pressure_Left_rear
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Boost_Pressure_Right_front
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Coolant_Outlet_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Crankcase_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Desired_Base_Spark_Timing
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_13
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_14
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_15
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_16
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Displayed_Spark_Timing_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Engine_Power_Output
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Engine_Torque
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Exhaust_Temperature_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/First_Exhaust_Temperature_Post_Turbine
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Fuel_Control_Valve_Left_Position_In_Percent
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Fuel_Control_Valve_Right_Position_In_Percent
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/IMAP_Left_Bank_rear
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/IMAP_Right_Bank_front
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Intake_Manifold_Absolute_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/LSU_Voltage_Left_Bank
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/LSU_Voltage_Right_Bank
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Main_Bearing_Temperature_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Oil_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Oil_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/RPM_Set_Point
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Reserve_Pressure_1_left
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Reserve_Pressure_2_right
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Second_Exhaust_Temperature_Post_Turbine
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Secondary_Voltage_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Spark_Reference_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/The_RPM_Modification_Value_From_A_Generator_Control
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Edge/Process/Motor/Throttle_Position
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Bus_B_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Bus_B_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Bus_B_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Bus_B_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Bus_B_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Bus_B_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Bus_B_Voltage_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Bus_B_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Bus_B_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/CIO308_Aux_Water_Intel_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/CIO308_Fuel_Intel_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/CIO308_Gen_Drive_End_Bearing_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/CIO308_Gen_Phase_A
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/CIO308_Gen_Phase_B
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/CIO308_Gen_Phase_C
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Cos_Phi
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Engine_Running_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Apparent_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Apparent_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Apparent_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Apparent_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Current_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Current_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Current_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Current_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Export_Active_Energy_Counter_Day
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Export_Active_Energy_Counter_Month
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Export_Active_Energy_Counter_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Export_Active_Energy_Counter_Week
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Export_Reactive_Energy_Counter_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_PF
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Reactive_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Reactive_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Reactive_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Voltage_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Generator_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/Multi_Input_23
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Generator/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Ambient_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Average_Exhaust_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Boost_Absolute_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Boost_Pressure_Left_rear
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Boost_Pressure_Right_front
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Coolant_Outlet_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Crankcase_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Desired_Base_Spark_Timing
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_13
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_14
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_15
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_16
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Displayed_Spark_Timing_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Engine_Power_Output
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Engine_Torque
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Exhaust_Temperature_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/First_Exhaust_Temperature_Post_Turbine
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Fuel_Control_Valve_Left_Position_In_Percent
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Fuel_Control_Valve_Right_Position_In_Percent
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/IMAP_Left_Bank_rear
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/IMAP_Right_Bank_front
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Intake_Manifold_Absolute_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/LSU_Voltage_Left_Bank
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/LSU_Voltage_Right_Bank
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Main_Bearing_Temperature_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Oil_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Oil_Temperature
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/RPM_Set_Point
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Reserve_Pressure_1_left
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Reserve_Pressure_2_right
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Second_Exhaust_Temperature_Post_Turbine
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Secondary_Voltage_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_10
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_11
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_12
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_4
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_5
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_6
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_8
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Spark_Reference_Cylinder_9
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/The_RPM_Modification_Value_From_A_Generator_Control
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Edge/Motor/Throttle_Position
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Analysis_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Act_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_App_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Curr_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Curr_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Curr_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Curr_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Freq
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Pwr_Fac
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Rea_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_React_Pwr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Unbalanced_Curr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Volt_L1-L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Volt_L1-N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Volt_L2-L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Volt_L2-N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Volt_L3-L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Elc_Volt_L3-N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Thd_Bearing_DE
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Thd_WTL1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Thd_WTL2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Generator/Thd_WTL3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_1L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_1R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_2L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_2R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_3L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_3R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_4L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_4R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_5L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_5R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_6L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Exh_Temp_Cyl_6R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Mcl_Bst_Pres_Act_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Mcl_Fuel_Control_Valve_Left_Position
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Mcl_Fuel_Control_Valve_Right_Position
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Mcl_Intk_Air_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Mcl_Thrtl_Valv_Pos
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Mec_Cyl_Exh_Gas_Temp_Avg_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Wao_Coolant_Out_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Wao_Eng_Oil_Pres
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Motor/Wao_Eng_Oil_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Dashboard/Times/Dt_Current_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Active_Output
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Apparent_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Current_Avg
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Current_IL1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Current_IL2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Current_IL3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Frequency
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Power_Factor
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Volt_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Volt_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Volt_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Volt_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Volt_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Generator/Volt_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Electrical_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Cyl_Exh_Gas_Temp_Avg_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_1L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_1R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_2L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_2R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_3L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_3R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_4L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_4R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_5L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_5R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_6L
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Exh_Temp_Cyl_6R
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Mixture_Avg_24hr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Motor/Speed_Avg_24hr
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mechanical_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mixture_Details/Motor/Fuel_Control_Valve_Left_Position
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mixture_Details/Motor/Fuel_Control_Valve_Right_Position
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mixture_Details/Motor/LP_Pressure
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mixture_Details/Motor/Temp_IntakeAir
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mixture_Details/Motor/Valve_Throttle
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Mixture_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Termo_Details/Generator/DE
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Termo_Details/Generator/Main_Bearing_Temp7
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Termo_Details/Generator/WTL1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Termo_Details/Generator/WTL2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Termo_Details/Generator/WTL3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Termo_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Water_Oil_Details/Motor/Wao_Coolant_Out_Temp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Press
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Tem
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/G902/UI/Water_Oil_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/GDIS01/Edge/Process/Motor/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/GDIS01/Snowflake/Edge/Motor/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/GDIS01/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/GDIS01/UI/Analysis_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/GDIS01/UI/Dashboard/Times/Dt_Current_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/GDIS01/UI/Electrical_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/GDIS01/UI/Mechanical_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/GDIS01/UI/Mixture_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/GDIS01/UI/Termo_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/GDIS01/UI/Water_Oil_Details/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Generation/Edge/Process/Actual_Volume_Today
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Generation/Edge/Process/FIT410_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Generation/Edge/Process/FIT410_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Generation/Edge/Process/One_Minute_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Generation/Edge/Process/PIT410_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Generation/Snowflake/Edge/Process/Actual_Volume_Today
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Generation/Snowflake/Edge/Process/FIT410_Total
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Generation/Snowflake/Edge/Process/FIT410_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Generation/Snowflake/Edge/Process/One_Minute_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Generation/Snowflake/Edge/Process/PIT410_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Generation/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Bus_B_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Bus_B_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Bus_B_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Bus_B_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Bus_B_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Bus_B_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Bus_B_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Bus_B_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Bus_B_Voltage_Phase_Angle_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Cos_Phi
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Apparent_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Apparent_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Current_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_PF
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Power_Multi_Input_20_Or_4th_CT_Input
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Reactive_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Reactive_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Voltage_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/Mains/Mains_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Phase_A_Active_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Phase_A_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Phase_A_Power_Factor
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Phase_A_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Phase_A_Voltage
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Phase_B_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Phase_C_Active_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Phase_C_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Phase_C_Power_Factor
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Phase_C_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Phase_C_Voltage
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Total_Export_Active_Energy
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Total_Export_Apparent_Energy
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Total_Export_Reactive_Energy
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Total_Instantaneous_Active_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Total_Instantaneous_Apparent_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Total_Instantaneous_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Edge/P2000T/Total_Power_Factor
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Bus_B_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Bus_B_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Bus_B_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Bus_B_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Bus_B_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Bus_B_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Bus_B_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Bus_B_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Bus_B_Voltage_Phase_Angle_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Cos_Phi
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Apparent_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Apparent_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Apparent_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Apparent_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Current_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Current_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Current_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Frequency_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Frequency_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Frequency_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_PF
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Power_Multi_Input_20_Or_4th_CT_Input
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Reactive_Power_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Reactive_Power_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Reactive_Power_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Voltage_L1_L2
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Voltage_L1_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Voltage_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Voltage_L2_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Voltage_L3_L1
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Voltage_L3_N
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/Mains/Mains_Voltage_Phase_Angle_L2_L3
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Phase_A_Active_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Phase_A_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Phase_A_Power_Factor
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Phase_A_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Phase_A_Voltage
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Phase_B_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Phase_C_Active_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Phase_C_Current
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Phase_C_Power_Factor
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Phase_C_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Phase_C_Voltage
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Total_Export_Active_Energy
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Total_Export_Apparent_Energy
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Total_Export_Reactive_Energy
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Total_Instantaneous_Active_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Total_Instantaneous_Apparent_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Total_Instantaneous_Reactive_Power
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Edge/P2000T/Total_Power_Factor
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Portico/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Reports/Condensate/Mass_Flow
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Reports/Energy/Power_Factor
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Reports/WhatsApp/Current_Time
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/FOV301_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/FOV301_Seconds
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/LT310_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/PI361_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/PIT301_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/PIT310_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/PIT362_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/TIT302_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/TIT311_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/TIT332_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Edge/Process/TIT361_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/FOV301_Hours
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/FOV301_Seconds
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/LT310_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/One_Second_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/PI361_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/PIT301_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/PIT310_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/PIT362_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/TIT302_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/TIT311_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/TIT332_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Edge/Process/TIT361_Val
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/Stabilization/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/UVR/Edge/Process/One_Minute_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/UVR/Edge/Process/PIT73274_Modbus_AI
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/UVR/Snowflake/Edge/Process/One_Minute_Change
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/UVR/Snowflake/Edge/Process/PIT73274_Modbus_AI
+unsAv1.0/Copower/Estacion Acacias/Cluster 3/UVR/Snowflake/Timestamp
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Active Energy Export
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Compression Flow Today
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Compression Pressure
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Dewpoint Flow
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Dewpoint Flow Today
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Dewpoint Pressure Sep
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Dewpoint Temp
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Generation Flow
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Generation Flow Today
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Generation Pressure
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Power G901
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Power G902
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Stab Flow
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Stab Flow Today
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Stab Level
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Stab Temp TIT311
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/Times/Dt_Current
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/URV Pressure
+unsAv1.0/Copower/Estacion Acacias/UI/UI_Overview/test
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201M/Cyl_Temp_Avg_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201N/Active_Total_Pwr_Actual_Day
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201N/App_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201N/Curr_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201N/Cyl_Temp_Avg_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201N/Gen_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201N/Rea_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201N/Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201O/App_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201O/Curr_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201O/Cyl_Temp_Avg_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201O/Gen_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201O/Pwr_Fac
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201O/Rea_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201O/Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201P/App_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201P/Curr_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201P/Cyl_Temp_Avg_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201P/Gen_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201P/Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201Q/Curr_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201Q/Cyl_Temp_Avg_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201Q/Gen_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/G201Q/Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/DASH/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/Snowflake/Timestamp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Analisys_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Generator/Elc_Act_Pwr_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Mcl_Bst_Pres_Act_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Mcl_Chg_Mix_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Mcl_Intk_Air_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Mcl_Lambda_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Mcl_Thrtl_Valv_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Mec_Cyl_Exh_Gas_Temp_Avg_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Mec_Speed_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Wao_Eng_Oil_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Wao_Eng_Oil_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Wao_Jacket_Wtr_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Wao_Jacket_Wtr_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Motor/Wao_Room_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Dashboard/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Electrical_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Mechanical_Details/Motor/Ds_Greater_Less
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Mechanical_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Mixture_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Termo_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201L/UI/Water_Oil_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/Snowflake/Timestamp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Analisys_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Generator/Elc_Act_Pwr_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Mcl_Bst_Pres_Act_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Mcl_Chg_Mix_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Mcl_Intk_Air_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Mcl_Lambda_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Mcl_Thrtl_Valv_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Mec_Cyl_Exh_Gas_Temp_Avg_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Mec_Speed_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Wao_Eng_Oil_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Wao_Eng_Oil_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Wao_Jacket_Wtr_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Wao_Jacket_Wtr_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Motor/Wao_Room_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Dashboard/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Electrical_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Mechanical_Details/Motor/Ds_Greater_Less
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Mechanical_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Mixture_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Termo_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201M/UI/Water_Oil_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Generator/Rx_513_Generator_Current_Average_Value
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Generator/Rx_600_Clock_Pulse
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Generator/Rx_609_Generator_Bearing_Drive_End_DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Generator/Rx_618_Generator_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Generator/Rx_619_Generator_Reactive_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Generator/Rx_620_Generator_Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Generator/Rx_621_Generator_Current_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Generator/Rx_622_Generator_Current_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Generator/Rx_623_Generator_Current_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_502_Jacket_Water_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_504_Engine_Oil_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_517_Exhaust_Gas_Temperature_Cylinder_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_519_Exhaust_Gas_Temperature_Cylinder_4
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_520_Exhaust_Gas_Temperature_Cylinder_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_523_Exhaust_Gas_Temperature_Cylinder_8
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_524_Exhaust_Gas_Temperature_Cylinder_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_526_Exhaust_Gas_Temperature_Cylinder_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_527_Exhaust_Gas_Temperature_Cylinder_12
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_528_Exhaust_Gas_Temperature_Cylinder_13
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_531_Exhaust_Gas_Temperature_Cylinder_16
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_532_Exhaust_Gas_Temperature_Cylinder_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_534_Exhaust_Gas_Temperature_Cylinder_19
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_611_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_628_TurboCharger_ByPass_Position
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Edge/Motor/Rx_631_Lambda_Tecjet
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Generator/Rx_513_Generator_Current_Average_Value
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Generator/Rx_600_Clock_Pulse
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Generator/Rx_609_Generator_Bearing_Drive_End_DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Generator/Rx_618_Generator_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Generator/Rx_619_Generator_Reactive_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Generator/Rx_620_Generator_Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Generator/Rx_621_Generator_Current_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Generator/Rx_622_Generator_Current_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Generator/Rx_623_Generator_Current_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_502_Jacket_Water_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_504_Engine_Oil_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_517_Exhaust_Gas_Temperature_Cylinder_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_519_Exhaust_Gas_Temperature_Cylinder_4
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_520_Exhaust_Gas_Temperature_Cylinder_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_523_Exhaust_Gas_Temperature_Cylinder_8
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_524_Exhaust_Gas_Temperature_Cylinder_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_526_Exhaust_Gas_Temperature_Cylinder_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_527_Exhaust_Gas_Temperature_Cylinder_12
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_528_Exhaust_Gas_Temperature_Cylinder_13
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_531_Exhaust_Gas_Temperature_Cylinder_16
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_532_Exhaust_Gas_Temperature_Cylinder_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_534_Exhaust_Gas_Temperature_Cylinder_19
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_611_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_628_TurboCharger_ByPass_Position
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/ProcessVariables/Motor/Rx_631_Lambda_Tecjet
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/Snowflake/Timestamp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Analisys_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Generator/Elc_Act_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Generator/Elc_Act_Pwr_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Generator/Elc_App_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Generator/Elc_Curr_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Generator/Elc_Curr_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Generator/Elc_Curr_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Generator/Elc_Curr_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Generator/Elc_React_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Generator/Elc_Unbalanced_Curr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Generator/Ele_Act_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Generator/Thd_Brng_Drv_End_DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mcl_Bst_Pres_Act_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mcl_Chg_Mix_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mcl_Intk_Air_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mcl_Lambda
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mcl_Lambda_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mcl_Thrtl_Valv_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Cyl_Exh_Gas_Temp_Avg_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_12
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_13
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_16
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_19
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_4
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_8
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Mec_Speed_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Wao_Eng_Oil_Pres
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Wao_Eng_Oil_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Wao_Eng_Oil_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Wao_Jacket_Wtr_Pres
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Wao_Jacket_Wtr_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Wao_Jacket_Wtr_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Motor/Wao_Room_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Status/Sts_Tot_Act_Out_Actual_Day
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Dashboard/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Electrical_Details/Generator/Act_Pwr_24
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Electrical_Details/Generator/Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Electrical_Details/Generator/Current_Avrg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Electrical_Details/Generator/Current_IL1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Electrical_Details/Generator/Current_IL2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Electrical_Details/Generator/Current_IL3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Electrical_Details/Generator/Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Electrical_Details/Generator/Reactive_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Electrical_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Ds_Greater_Less
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_12
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_13
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_16
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_19
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_4
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_8
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Motor/Speed_Avg_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mechanical_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mixture_Details/Motor/LP_Lambda
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mixture_Details/Motor/LP_Lambda_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mixture_Details/Motor/Temp_IntakeAir_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mixture_Details/Motor/Valve_ByPass
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Mixture_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Termo_Details/Generator/Avg_DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Termo_Details/Generator/Avg_NDE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Termo_Details/Generator/Avg_WTL1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Termo_Details/Generator/Avg_WTL2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Termo_Details/Generator/Avg_WTL3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Termo_Details/Generator/DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Termo_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Tem_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Water_Oil_Details/Motor/Wao_Jacket_Water_Press
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Water_Oil_Details/Motor/Wao_Jacket_Water_Press_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201N/UI/Water_Oil_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_511_Generator_Power_Factor
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_512_Generator_Frecuency
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_513_Generator_Current_Average_Value
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_600_Clock_Pulse
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_604_Generator_Desbalance_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_605_Excitacion_Voltage
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_606_Generator_Winding_Temperature_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_607_Generator_Winding_Temperature_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_608_Generator_Winding_Temperature_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_609_Generator_Bearing_Drive_End_DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_618_Generator_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_619_Generator_Reactive_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_620_Generator_Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_621_Generator_Current_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_622_Generator_Current_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Generator/Rx_623_Generator_Current_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_502_Jacket_Water_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_504_Engine_Oil_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_516_Exhaust_Gas_Temperature_Cylinder_1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_519_Exhaust_Gas_Temperature_Cylinder_4
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_520_Exhaust_Gas_Temperature_Cylinder_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_521_Exhaust_Gas_Temperature_Cylinder_6
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_522_Exhaust_Gas_Temperature_Cylinder_7
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_524_Exhaust_Gas_Temperature_Cylinder_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_525_Exhaust_Gas_Temperature_Cylinder_10
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_526_Exhaust_Gas_Temperature_Cylinder_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_527_Exhaust_Gas_Temperature_Cylinder_12
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_529_Exhaust_Gas_Temperature_Cylinder_14
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_532_Exhaust_Gas_Temperature_Cylinder_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_533_Exhaust_Gas_Temperature_Cylinder_18
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_601_Fuel_Mixture_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_611_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_628_TurboCharger_ByPass_Position
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_631_Lambda_Tecjet
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Edge/Motor/Rx_651_Intake_Air_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_511_Generator_Power_Factor
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_512_Generator_Frecuency
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_513_Generator_Current_Average_Value
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_600_Clock_Pulse
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_604_Generator_Desbalance_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_605_Excitacion_Voltage
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_606_Generator_Winding_Temperature_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_607_Generator_Winding_Temperature_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_608_Generator_Winding_Temperature_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_609_Generator_Bearing_Drive_End_DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_618_Generator_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_619_Generator_Reactive_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_620_Generator_Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_621_Generator_Current_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_622_Generator_Current_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Generator/Rx_623_Generator_Current_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_502_Jacket_Water_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_504_Engine_Oil_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_516_Exhaust_Gas_Temperature_Cylinder_1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_519_Exhaust_Gas_Temperature_Cylinder_4
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_520_Exhaust_Gas_Temperature_Cylinder_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_521_Exhaust_Gas_Temperature_Cylinder_6
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_522_Exhaust_Gas_Temperature_Cylinder_7
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_524_Exhaust_Gas_Temperature_Cylinder_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_525_Exhaust_Gas_Temperature_Cylinder_10
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_526_Exhaust_Gas_Temperature_Cylinder_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_527_Exhaust_Gas_Temperature_Cylinder_12
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_529_Exhaust_Gas_Temperature_Cylinder_14
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_532_Exhaust_Gas_Temperature_Cylinder_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_533_Exhaust_Gas_Temperature_Cylinder_18
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_601_Fuel_Mixture_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_611_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_628_TurboCharger_ByPass_Position
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_631_Lambda_Tecjet
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/ProcessVariables/Motor/Rx_651_Intake_Air_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/Snowflake/Timestamp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Analisys_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Elc_Act_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Elc_Act_Pwr_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Elc_App_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Elc_Curr_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Elc_Curr_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Elc_Curr_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Elc_Curr_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Elc_Freq
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Elc_Pwr_Fac
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Elc_React_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Elc_Unbalanced_Curr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Ele_Act_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Thd_Brng_Drv_End_DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Thd_Wndg_Temp_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Thd_Wndg_Temp_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Generator/Thd_Wndg_Temp_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mcl_Bst_Pres_Act_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mcl_Chg_Mix_Temp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mcl_Chg_Mix_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mcl_Intk_Air_Temp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mcl_Intk_Air_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mcl_Lambda
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mcl_Lambda_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mcl_Thrtl_Valv_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Cyl_Exh_Gas_Temp_Avg_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_10
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_12
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_14
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_18
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_4
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_6
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_7
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Mec_Speed_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Wao_Eng_Oil_Pres
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Wao_Eng_Oil_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Wao_Eng_Oil_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Wao_Jacket_Wtr_Pres
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Wao_Jacket_Wtr_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Wao_Jacket_Wtr_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Motor/Wao_Room_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Dashboard/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Electrical_Details/Generator/Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Electrical_Details/Generator/Current_Avrg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Electrical_Details/Generator/Current_IL1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Electrical_Details/Generator/Current_IL2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Electrical_Details/Generator/Current_IL3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Electrical_Details/Generator/Frequency
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Electrical_Details/Generator/Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Electrical_Details/Generator/Power_Factor
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Electrical_Details/Generator/Reactive_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Electrical_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Ds_Greater_Less
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_10
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_12
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_14
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_18
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_4
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_6
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_7
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Mixture
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Motor/Speed_Avg_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mechanical_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mixture_Details/Motor/LP_Lambda
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mixture_Details/Motor/LP_Lambda_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mixture_Details/Motor/Temp_IntakeAir
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mixture_Details/Motor/Temp_IntakeAir_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mixture_Details/Motor/Temp_Mix
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mixture_Details/Motor/Temp_Mix_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mixture_Details/Motor/Valve_ByPass
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Mixture_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Termo_Details/Generator/Avg_DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Termo_Details/Generator/Avg_NDE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Termo_Details/Generator/Avg_WTL1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Termo_Details/Generator/Avg_WTL2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Termo_Details/Generator/Avg_WTL3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Termo_Details/Generator/DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Termo_Details/Generator/WTL1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Termo_Details/Generator/WTL2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Termo_Details/Generator/WTL3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Termo_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Press
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Press_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Tem_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Water_Oil_Details/Motor/Wao_Jacket_Water_Press
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201O/UI/Water_Oil_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_512_Generator_Frecuency
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_513_Generator_Current_Average_Value
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_514_Generator_Voltage_Average_Value_f-f
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_600_Clock_Pulse
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_604_Generator_Desbalance_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_606_Generator_Winding_Temperature_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_607_Generator_Winding_Temperature_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_608_Generator_Winding_Temperature_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_615_Generator_Voltage_L1-L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_616_Generator_Voltage_L2-L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_618_Generator_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_619_Generator_Reactive_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_620_Generator_Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_621_Generator_Current_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_622_Generator_Current_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Generator/Rx_623_Generator_Current_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Motor/Rx_504_Engine_Oil_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Motor/Rx_517_Exhaust_Gas_Temperature_Cylinder_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Motor/Rx_520_Exhaust_Gas_Temperature_Cylinder_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Motor/Rx_525_Exhaust_Gas_Temperature_Cylinder_10
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Motor/Rx_530_Exhaust_Gas_Temperature_Cylinder_15
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Motor/Rx_532_Exhaust_Gas_Temperature_Cylinder_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Motor/Rx_611_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Motor/Rx_628_TurboCharger_ByPass_Position
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Motor/Rx_631_Lambda_Tecjet
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Edge/Motor/Rx_651_Intake_Air_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_512_Generator_Frecuency
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_513_Generator_Current_Average_Value
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_514_Generator_Voltage_Average_Value_f-f
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_600_Clock_Pulse
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_604_Generator_Desbalance_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_606_Generator_Winding_Temperature_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_607_Generator_Winding_Temperature_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_608_Generator_Winding_Temperature_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_615_Generator_Voltage_L1-L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_616_Generator_Voltage_L2-L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_618_Generator_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_619_Generator_Reactive_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_620_Generator_Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_621_Generator_Current_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_622_Generator_Current_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Generator/Rx_623_Generator_Current_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_504_Engine_Oil_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_517_Exhaust_Gas_Temperature_Cylinder_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_518_Exhaust_Gas_Temperature_Cylinder_3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_520_Exhaust_Gas_Temperature_Cylinder_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_521_Exhaust_Gas_Temperature_Cylinder_6
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_525_Exhaust_Gas_Temperature_Cylinder_10
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_530_Exhaust_Gas_Temperature_Cylinder_15
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_532_Exhaust_Gas_Temperature_Cylinder_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_534_Exhaust_Gas_Temperature_Cylinder_19
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_611_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_628_TurboCharger_ByPass_Position
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_631_Lambda_Tecjet
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/ProcessVariables/Motor/Rx_651_Intake_Air_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/Snowflake/Timestamp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Analisys_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_Act_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_Act_Pwr_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_App_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_Curr_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_Curr_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_Curr_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_Curr_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_Freq
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_React_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_Unbalanced_Curr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_Volt_L1-L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Elc_Volt_L2-L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Ele_Act_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Thd_Wndg_Temp_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Thd_Wndg_Temp_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Generator/Thd_Wndg_Temp_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mcl_Bst_Pres_Act_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mcl_Chg_Mix_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mcl_Intk_Air_Temp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mcl_Intk_Air_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mcl_Lambda
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mcl_Lambda_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mcl_Thrtl_Valv_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mec_Cyl_Exh_Gas_Temp_Avg_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_10
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_15
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_19
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_6
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mec_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Mec_Speed_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Wao_Eng_Oil_Pres
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Wao_Eng_Oil_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Wao_Eng_Oil_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Wao_Jacket_Wtr_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Wao_Jacket_Wtr_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Motor/Wao_Room_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Dashboard/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Electrical_Details/Generator/Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Electrical_Details/Generator/Current_Avrg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Electrical_Details/Generator/Current_IL1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Electrical_Details/Generator/Current_IL2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Electrical_Details/Generator/Current_IL3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Electrical_Details/Generator/Frequency
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Electrical_Details/Generator/Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Electrical_Details/Generator/Reactive_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Electrical_Details/Generator/Volt_L1_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Electrical_Details/Generator/Volt_L2_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Electrical_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Ds_Greater_Less
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_10
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_15
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_17
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_19
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_5
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_6
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Mixture_Avg_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Motor/Speed_Avg_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mechanical_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mixture_Details/Motor/LP_Lambda
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mixture_Details/Motor/LP_Lambda_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mixture_Details/Motor/LP_Pressure_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mixture_Details/Motor/Temp_IntakeAir
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mixture_Details/Motor/Temp_IntakeAir_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mixture_Details/Motor/Temp_Mix_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mixture_Details/Motor/Valve_ByPass
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Mixture_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Termo_Details/Generator/Avg_DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Termo_Details/Generator/Avg_NDE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Termo_Details/Generator/Avg_WTL1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Termo_Details/Generator/Avg_WTL2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Termo_Details/Generator/Avg_WTL3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Termo_Details/Generator/Max_WTL3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Termo_Details/Generator/WTL1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Termo_Details/Generator/WTL2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Termo_Details/Generator/WTL3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Termo_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Press
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Press_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Tem_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Water_Oil_Details/Motor/Wao_Jacket_Water_Press_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201P/UI/Water_Oil_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Generator/Rx_513_Generator_Current_Average_Value
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Generator/Rx_600_Clock_Pulse
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Generator/Rx_605_Excitacion_Voltage
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Generator/Rx_618_Generator_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Generator/Rx_620_Generator_Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Generator/Rx_621_Generator_Current_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Generator/Rx_622_Generator_Current_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Generator/Rx_623_Generator_Current_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_501_Jacket_Water_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_503_Engine_Oil_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_504_Engine_Oil_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_517_Exhaust_Gas_Temperature_Cylinder_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_521_Exhaust_Gas_Temperature_Cylinder_6
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_522_Exhaust_Gas_Temperature_Cylinder_7
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_524_Exhaust_Gas_Temperature_Cylinder_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_526_Exhaust_Gas_Temperature_Cylinder_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_528_Exhaust_Gas_Temperature_Cylinder_13
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_530_Exhaust_Gas_Temperature_Cylinder_15
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_533_Exhaust_Gas_Temperature_Cylinder_18
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_534_Exhaust_Gas_Temperature_Cylinder_19
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_535_Exhaust_Gas_Temperature_Cylinder_20
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_611_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_628_TurboCharger_ByPass_Position
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_631_Lambda_Tecjet
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Edge/Motor/Rx_651_Intake_Air_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Generator/Rx_513_Generator_Current_Average_Value
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Generator/Rx_600_Clock_Pulse
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Generator/Rx_605_Excitacion_Voltage
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Generator/Rx_618_Generator_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Generator/Rx_620_Generator_Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Generator/Rx_621_Generator_Current_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Generator/Rx_622_Generator_Current_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Generator/Rx_623_Generator_Current_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_501_Jacket_Water_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_503_Engine_Oil_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_504_Engine_Oil_Pressure
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_517_Exhaust_Gas_Temperature_Cylinder_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_521_Exhaust_Gas_Temperature_Cylinder_6
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_522_Exhaust_Gas_Temperature_Cylinder_7
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_524_Exhaust_Gas_Temperature_Cylinder_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_526_Exhaust_Gas_Temperature_Cylinder_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_528_Exhaust_Gas_Temperature_Cylinder_13
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_530_Exhaust_Gas_Temperature_Cylinder_15
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_533_Exhaust_Gas_Temperature_Cylinder_18
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_534_Exhaust_Gas_Temperature_Cylinder_19
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_535_Exhaust_Gas_Temperature_Cylinder_20
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_611_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_628_TurboCharger_ByPass_Position
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_631_Lambda_Tecjet
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/ProcessVariables/Motor/Rx_651_Intake_Air_Temperature
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/Snowflake/Timestamp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Analisys_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Generator/Elc_Act_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Generator/Elc_Act_Pwr_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Generator/Elc_App_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Generator/Elc_Curr_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Generator/Elc_Curr_L1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Generator/Elc_Curr_L2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Generator/Elc_Curr_L3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Generator/Elc_Unbalanced_Curr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Generator/Ele_Act_Pwr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mcl_Bst_Pres_Act_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mcl_Chg_Mix_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mcl_Intk_Air_Temp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mcl_Intk_Air_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mcl_Lambda
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mcl_Lambda_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mcl_Thrtl_Valv_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Cyl_Exh_Gas_Temp_Avg_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_13
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_15
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_18
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_19
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_20
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_6
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_7
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Exh_Gas_Temp_Cyl_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Mec_Speed_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Wao_Eng_Oil_Pres
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Wao_Eng_Oil_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Wao_Eng_Oil_Temp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Wao_Eng_Oil_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Wao_Jacket_Wtr_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Wao_Jacket_Wtr_Temp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Wao_Jacket_Wtr_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Motor/Wao_Room_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Status/Sts_Tot_Act_Out_Actual_Day
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Dashboard/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Electrical_Details/Generator/Act_Pwr_24
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Electrical_Details/Generator/Apparent_Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Electrical_Details/Generator/Current_Avrg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Electrical_Details/Generator/Current_IL1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Electrical_Details/Generator/Current_IL2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Electrical_Details/Generator/Current_IL3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Electrical_Details/Generator/Power
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Electrical_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Ds_Greater_Less
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_11
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_13
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_15
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_18
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_19
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_20
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_6
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_7
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Exh_Gas_Temp_Cyl_9
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Mixture_Avg_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Speed
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Motor/Speed_Avg_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mechanical_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mixture_Details/Motor/LP_Lambda
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mixture_Details/Motor/LP_Lambda_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mixture_Details/Motor/LP_Pressure_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mixture_Details/Motor/Temp_IntakeAir
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mixture_Details/Motor/Temp_IntakeAir_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mixture_Details/Motor/Temp_Mix_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mixture_Details/Motor/Valve_ByPass
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Mixture_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Termo_Details/Generator/Avg_DE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Termo_Details/Generator/Avg_NDE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Termo_Details/Generator/Avg_WTL1
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Termo_Details/Generator/Avg_WTL2
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Termo_Details/Generator/Avg_WTL3
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Termo_Details/Generator/Max_NDE
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Termo_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Tem
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Water_Oil_Details/Motor/Wao_Engine_Oil_Tem_Avg
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201Q/UI/Water_Oil_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/Snowflake/Timestamp
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Analisys_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Generator/Elc_Act_Pwr_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Mcl_Bst_Pres_Act_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Mcl_Chg_Mix_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Mcl_Intk_Air_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Mcl_Lambda_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Mcl_Thrtl_Valv_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Mcl_TurboChg_ByPass_Pos_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Mec_Cyl_Exh_Gas_Temp_Avg_Val_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Mec_Speed_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Wao_Eng_Oil_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Wao_Eng_Oil_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Wao_Jacket_Wtr_Pres_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Wao_Jacket_Wtr_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Motor/Wao_Room_Temp_24hr
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Dashboard/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Electrical_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Mechanical_Details/Motor/Ds_Greater_Less
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Mechanical_Details/Times/Dt_Current_Time
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Mixture_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Termo_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/G201R/UI/Water_Oil_Details/Times/Dt_Current
+unsAv1.0/Copower/La Cira Infantas/Auto Generacion 2/Time_Stamp
+unsAv1.0/Time_Stamp
+unsAv1.0/Time_Stamp 1
